@@ -1,5 +1,9 @@
 # Ansible AWS NodeApp + Nexus Deployment
 
+[![Release](https://img.shields.io/badge/release-v1.0.0-blue)](https://github.com/David-Ops25/ansible-aws-nodeapp-nexus-deployment/releases)
+![Ansible](https://img.shields.io/badge/ansible-automation-ee0000)
+![Terraform](https://img.shields.io/badge/terraform-provisioning-7b42bc)
+
 Ansible-focused repository for provisioning and configuring AWS EC2 hosts to run a Node.js application and Nexus Repository Manager.
 
 ## Project Goal
